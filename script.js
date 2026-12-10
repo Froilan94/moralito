@@ -1,15 +1,15 @@
 const MISSIONS = [
-  {title:"Los gastos, en orden y a tiempo",description:"Reflejo de gastos por departamento en la fecha pactada: el día 10 de cada mes.",photo:"assets/froi.png",who:"Froi",key:"EL",hint:"La primera pieza es el artículo que acompaña a la palabra «moralito».",hash:"737fdab9cd604c4018fb1bc5bbfffb38d9179609fa2306242a47a73d28a7183e"},
-  {title:"Auditoría institucional finalizada",description:"Auditoría institucional finalizada y sin errores o inconsistencias materiales que impidan su funcionamiento.",photo:"assets/mer.png",who:"Mer",key:"MORA",hint:"Busca las primeras cuatro letras de la palabra «moralito».",hash:"d7a560101874df71bda2907cda74c5b2906f2acf5b5458398fde2b12bacbfb38"},
-  {title:"Cumplimiento del 100%",description:"Informe de cumplimiento de la Ley contra el Lavado de Dinero y Financiamiento al Terrorismo con 100% de cumplimiento.",photo:"assets/yoly.png",who:"Yoly",key:"LITO",hint:"Completa la palabra «mora...».",hash:"411c73d595b9b9045a0bf0d6adbd0912c2273eb8174d6b12668cbfc387551483"},
-  {title:"Mundo Renovado, auditado a fondo",description:"Auditoría a fondo de Mundo Renovado sin errores o inconsistencias materiales.",photo:"assets/cris.png",who:"Cris",key:"ESTA",hint:"Une el verbo «estar» con el demostrativo que indica ubicación: «...».",hash:"26e5772df8421cc4f34a94d38eed35a2e6dc7e73ace7035e669fe89ea1244801"},
-  {title:"Manuales actualizados y socializados",description:"Manuales actualizados y socializados con el personal.",photo:"assets/equipo.png",who:"TEAM",key:"BAJO",hint:"Una preposición que indica que algo se encuentra en una posición inferior.",hash:"28fb966b60f8c1d739bb8a8aefa00f016bfc13a988c41664d6ad06b6642b8239"},
-  {title:"Un equipo que hace que todo suceda",description:"Detrás de cada resultado hay coordinación, compromiso y trabajo compartido. Este logro es de todo el equipo.",photo:"assets/equipo.png",who:"TEAM",key:"ELARBOL",acceptedKeys:["ARBOL","ELARBOL"],hint:"Tiene raíces, tronco, ramas y hojas… y en este lugar hay muchos: «el ...».",hash:"4f64222cc607abf459ff884fb1032e0135b5e5a3f0febf048e6f6be8008d62a5"}
+  {title:"Los gastos, en orden y a tiempo",description:"Reflejo de gastos por departamento en la fecha pactada: el día 10 de cada mes.",photo:"assets/froi.png",who:"Froi",key:"EL",hint:"Artículo masculino singular que va antes de «Morralito».",hash:"737fdab9cd604c4018fb1bc5bbfffb38d9179609fa2306242a47a73d28a7183e"},
+  {title:"Auditoría institucional finalizada",description:"Auditoría institucional finalizada y sin errores o inconsistencias materiales que impidan su funcionamiento.",photo:"assets/mer.png",who:"Mer",key:"MORRA",hint:"Las primeras cinco letras de la palabra «Morralito».",hash:"f007b173f908c45ac83a5c50e38c6b84886806d45133397298c2b828680b3005"},
+  {title:"Cumplimiento del 100%",description:"Informe de cumplimiento de la Ley contra el Lavado de Dinero y Financiamiento al Terrorismo con 100% de cumplimiento.",photo:"assets/yoly.png",who:"Yoly",key:"LITO",hint:"Las últimas cuatro letras de la palabra «Morralito».",hash:"411c73d595b9b9045a0bf0d6adbd0912c2273eb8174d6b12668cbfc387551483"},
+  {title:"Mundo Renovado, auditado a fondo",description:"Auditoría a fondo de Mundo Renovado sin errores o inconsistencias materiales.",photo:"assets/cris.png",who:"Cris",key:"ESTA",hint:"Conjuga el verbo «estar» para completar: «Él ___ contento».",hash:"26e5772df8421cc4f34a94d38eed35a2e6dc7e73ace7035e669fe89ea1244801"},
+  {title:"Manuales actualizados y socializados",description:"Manuales actualizados y socializados con el personal.",photo:"assets/equipo.png",who:"TEAM",key:"DEBAJO",hint:"Lo contrario de «encima».",hash:"f097b7399886156518bf27159e5517417922ca07b559ef808c865dbda962db98"},
+  {title:"Un equipo que hace que todo suceda",description:"Detrás de cada resultado hay coordinación, compromiso y trabajo compartido. Este logro es de todo el equipo.",photo:"assets/equipo.png",who:"TEAM",key:"DEUNARBOL",acceptedKeys:["DEUNARBOL", "UNARBOL"],hint:"¿Dónde exactamente? «de» + un artículo indefinido + algo que tiene raíces, tronco, ramas y hojas.",hash:"1bfc104d997e0eb394ef18cb6893502ce56e6ac44a6457ed93e724889a403304"}
 ];
-const FRAGMENTS=["EL","MORA","LITO","ESTA","BAJO","ELARBOL"];
-const FINAL_HASH="5b8549e806dd864e5bad791cb6d836f0ff4e6c5d70aa105ffbe7ea970a8e575c";
-const FINAL_MESSAGE="¡El Moralito de Logros está escondido debajo de un árbol! Pero… ¿de cuál? Usa la pista maestra.";
-const BURLAS=["¡No me atraparás!","Ese Moralito de Logros ahora es mío 😏","¿Buscas algo? ¡Sigue intentando!","Las cuentas no cuadran sin mí","¡Atrápame si puedes!","¡Qué equipo tan distraído!"];
+const FRAGMENTS=["EL","MORRA","LITO","ESTÁ","DEBAJO","DE UN ÁRBOL"];
+const FINAL_HASH="f8471cb22a21fea2de8e8b3ef70dc3642b4f203bbf2421454008807f37e2edeb";
+const FINAL_MESSAGE="¡El Morralito de Logros está escondido debajo de un árbol! Pero… ¿de cuál? Usa la pista maestra.";
+const BURLAS=["¡No me atraparás!","Ese Morralito de Logros ahora es mío 😏","¿Buscas algo? ¡Sigue intentando!","Las cuentas no cuadran sin mí","¡Atrápame si puedes!","¡Qué equipo tan distraído!"];
 const $=id=>document.getElementById(id);
 const normalize=value=>value.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase().replace(/[^A-Z0-9]/g,"");
 // SHA-256 en JS puro: respaldo para cuando crypto.subtle no está disponible (páginas http:// fuera de localhost)
@@ -121,8 +121,8 @@ $("finalForm").addEventListener("submit",async e=>{
   $("finalAnswer").blur();
   if(await digest($("finalAnswer").value)===FINAL_HASH){
     $("finalStatus").textContent="";$("revealLocation").textContent=FINAL_MESSAGE;showScreen("reveal");showMasterClue();setupShare();
-    $("roamer").classList.add("gone");talk("¡Noooo! ¡Encontraron el Moralito de Logros!");
-  }else{$("finalStatus").textContent="Ese mensaje no es correcto. Junta las seis piezas en el orden de las misiones.";talk("Frío, frío...");}
+    $("roamer").classList.add("gone");talk("¡Noooo! ¡Encontraron el Morralito de Logros!");
+  }else{$("finalStatus").textContent="Ese mensaje no es correcto. Junta las seis piezas en el orden de las misiones (ej.: «El … está …»).";talk("Frío, frío...");}
 });
 // Pista maestra: se carga hasta la revelación. Si aún no existe pista.jpeg, se muestra default.png
 const CLUE_URL="assets/pista.jpeg", CLUE_FALLBACK="assets/default.png";
