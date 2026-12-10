@@ -2,7 +2,6 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-<<<<<<< HEAD
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#10291e">
   <meta name="description" content="Una misión navideña para recuperar los logros del Departamento de Contabilidad y Finanzas.">
@@ -11,16 +10,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=5">
-=======
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10291e">
-  <meta name="description" content="UnA misión navideña para recuperar los logros del Departamento de Contabilidad y Finanzas.">
-  <title>El Grinch se robó nuestro Muralito de Logros | Contabilidad y Finanzas</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
->>>>>>> origin/main
 </head>
 <body>
   <div class="snow" aria-hidden="true"></div>
@@ -34,13 +23,8 @@
       <div class="screen-wrap intro-layout">
         <div class="intro-copy">
           <p class="eyebrow"><span class="pulse"></span> TENEMOS UN PEQUEÑO PROBLEMA...</p>
-<<<<<<< HEAD
           <h1>¡Alguien se robó<br><em>nuestro Moralito de Logros!</em></h1>
           <p class="lead">El Departamento de Contabilidad y Finanzas tenía listo su Moralito de Logros para el buró, pero el Grinch se adelantó y lo escondió. Para recuperarlo, tendremos que superar sus pequeñas trampas.</p>
-=======
-          <h1>¡Alguien se robó<br><em>nuestro Muralito de Logros!</em></h1>
-          <p class="lead">El Departamento de Contabilidad y Finanzas tenía listo su Muralito de Logros para el buró, pero el Grinch se adelantó y lo escondió. Para recuperarlo, tendremos que superar sus pequeñas trampas.</p>
->>>>>>> origin/main
           <button class="btn btn-primary" id="startBtn">Comenzar la búsqueda <span>↘</span></button>
           <p class="micro">6 misiones · 6 piezas · 1 escondite secreto</p>
         </div>
@@ -74,11 +58,7 @@
           <div class="clue-card"><span>PISTA DEL GRINCH</span><p id="missionHint"></p></div>
           <form id="missionForm" class="answer-form">
             <label for="missionAnswer">Tu clave</label>
-<<<<<<< HEAD
             <div class="input-row"><input id="missionAnswer" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Escribe la clave" required><button class="btn btn-primary">Desbloquear</button></div>
-=======
-            <div class="input-row"><input id="missionAnswer" autocomplete="off" placeholder="Escribe la clave" required><button class="btn btn-primary">Desbloquear</button></div>
->>>>>>> origin/main
           </form>
           <p class="status" id="missionStatus" aria-live="polite"></p>
           <div class="achievement hidden" id="achievement">
@@ -94,20 +74,12 @@
       <div class="screen-wrap final-layout">
         <div class="final-copy">
           <p class="eyebrow">EL ÚLTIMO DESAFÍO</p>
-<<<<<<< HEAD
           <h2>¿Dónde escondió<br><em>el Moralito de Logros?</em></h2>
-=======
-          <h2>¿Dónde escondió<br><em>el Muralito de Logros?</em></h2>
->>>>>>> origin/main
           <p class="lead">Ya tienes las seis piezas. Júntalas en el orden en que las encontraste y escribe el mensaje completo para descubrir el escondite.</p>
           <div class="tiles" id="tiles"></div>
           <form id="finalForm" class="answer-form">
             <label for="finalAnswer">Mensaje secreto</label>
-<<<<<<< HEAD
             <div class="input-row"><input id="finalAnswer" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Escribe la frase completa" required><button class="btn btn-primary">Revelar</button></div>
-=======
-            <div class="input-row"><input id="finalAnswer" autocomplete="off" placeholder="Escribe la frase completa" required><button class="btn btn-primary">Revelar</button></div>
->>>>>>> origin/main
           </form>
           <p class="status" id="finalStatus" aria-live="polite"></p>
         </div>
@@ -119,7 +91,6 @@
         <p class="eyebrow">¡CASO RESUELTO!</p>
         <h2>¡Lo encontramos!</h2>
         <p class="reveal-lead" id="revealLocation"></p>
-<<<<<<< HEAD
         <div class="master-clue">
           <div class="master-clue-top"><span>🔎 PISTA MAESTRA</span><b>Busca este árbol</b></div>
           <a id="clueLink" href="#" target="_blank" rel="noopener"><img id="clueImg" alt="Foto del árbol donde está escondido el Moralito de Logros"></a>
@@ -132,13 +103,6 @@
         <p class="reveal-note">El Grinch podrá esconder un cartel, pero nunca el trabajo y los resultados de un gran equipo.</p>
         <div class="grinch-last">«¡Bah! Yo solo lo estaba cuidando... ¡de nada!» — El Grinch</div>
         <div class="recovered-stamp">MORALITO DE LOGROS RECUPERADO ✦</div>
-=======
-        <figure class="xmas-card"><img src="assets/tarjeta-navidad.png" alt="Tarjeta de Navidad del equipo de Contabilidad y Finanzas"></figure>
-        <a class="btn btn-primary" id="downloadCard" href="assets/tarjeta-navidad.png" download="Tarjeta-Navidad-Contabilidad-y-Finanzas.png">Descargar tarjeta 🎄</a>
-        <p class="reveal-note">El Grinch podrá esconder un cartel, pero nunca el trabajo y los resultados de un gran equipo.</p>
-        <div class="grinch-last">«¡Bah! Yo solo lo estaba cuidando... ¡de nada!» — El Grinch</div>
-        <div class="recovered-stamp">MURALITO DE LOGROS RECUPERADO ✦</div>
->>>>>>> origin/main
       </div>
     </section>
     <div class="grinch-roamer" id="roamer" role="button" tabindex="0" aria-label="Grinch travieso">
@@ -163,10 +127,6 @@
     <div class="nav-center"><span id="navLabel">INTRODUCCIÓN</span><div class="dots" id="dots"></div></div>
     <button class="nav-btn" id="nextBtn">Siguiente →</button>
   </nav>
-<<<<<<< HEAD
   <script src="script.js?v=5"></script>
-=======
-  <script src="script.js?v=3"></script>
->>>>>>> origin/main
 </body>
 </html>
